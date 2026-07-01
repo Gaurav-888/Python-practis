@@ -1,0 +1,8 @@
+
+start with = ^ , 
+'+' = join 
+'\' =regics me kisi bhi caractor ko search karne ke liye 
+'?' = it chack to only one time ,it work 0 ,1 
+\w = give string search 
+{condition ke liye use this} 
+$ = pichhe se chack karne ke liye 

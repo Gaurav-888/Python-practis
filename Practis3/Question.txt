@@ -1,0 +1,59 @@
+2. String & Character Logic
+
+Check if two strings are anagrams of each other.
+
+Count how many vowels, consonants, digits, and symbols are in a string.
+
+Reverse every second word in a given sentence.
+
+Remove all duplicate characters from a string without using sets.
+
+Write a function to find the first non-repeating character in a string.
+
+Convert a string like "a3b2c1" into "aaabbc".
+
+
+
+
+✅ 🟦 20 Medium-Level Questions (Add List Items)
+
+Ek list hai [1, 2, 3, 4]. End me 5 add karo without using append().
+
+Empty list banao. User se 5 values lo aur list me add karo.
+
+List [10, 20, 40, 50] me 30 ko index 2 par insert karo.
+
+Two lists ko combine karo without using + operator or extend().
+
+List me har string ke aage "Hi_" add karke new list banao.
+
+List [1, 2, 3] ko 3 times repeat karke new list banao (without using *).
+
+List me sirf unique elements add karo (duplicate add na ho).
+
+Ek list ke sabhi elements ko dusri list me index-by-index insert karo.
+
+Multiple input values (user se space-separated) list me add karo.
+
+List me numbers add karte hue ensure karo ki list always sorted rahe.
+
+
+(11) List me item add karo sirf agar wo even number ho.
+
+List ke har element me 10 add karke new list banao.
+
+List of lists me ek new sub-list add karo.
+
+List me items insert karo jisse output reverse order me ho.
+
+Ek list of numbers hai — positive numbers ko ek list me aur negative numbers ko dusri list me add karo.
+
+Ek list ke elements ko ek nayi list me add karo but index 0 par 0 insert bhi karo.
+
+List ke sabhi elements ko add karte hue ek running-sum list banao.
+
+List me sirf wahi items add karo jo palindrome ho.
+
+List me har item ke beech me "*" add karo.
+
+List [1, 2, 3, 4] ko modify karo jisse even indexes par "X" add ho
